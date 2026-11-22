@@ -15,7 +15,7 @@ becomes **Decided**.
 
 | File | What it covers | State |
 | --- | --- | --- |
-| [00-how-it-plays.md](00-how-it-plays.md) | One moment of play: controls, fights, ability shapes, statuses, resources, what is ruled out | Proposed, waiting on Daka's check |
+| [00-how-it-plays.md](00-how-it-plays.md) | One moment of play: controls, fights, ability shapes, statuses, resources, what is ruled out | Decided (Daka's rewrite, 22 Nov) |
 | [01-vision.md](01-vision.md) | Pitch, pillars, what kind of game this is | Rounds 1 and 2 written |
 | [02-crawler-and-death.md](02-crawler-and-death.md) | The character you play, what lasts, how death works | Rounds 1 and 2 written |
 | [03-floors.md](03-floors.md) | How floors work, and floors 1 to 3 | Rounds 1 and 2 written |

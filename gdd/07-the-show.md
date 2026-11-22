@@ -22,6 +22,7 @@
 
 - **Every player gets their own Dungeon Guide**, who advises them. A Guide typically works for a whole group of
   interconnected players.
+- The Guide is a **mentor who lives in the safe rooms** and guides the player there.
 - The Guide **cannot fight**, unless a player's ability ropes it in and turns it from a special NPC into a
   fighting one.
 - The Guide must warn the player of a god's positives and negatives before they commit to worship (see

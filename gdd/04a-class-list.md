@@ -167,7 +167,7 @@ lean, not a whole floor; drawbacks all bite while you are alive; taglines rewrit
 ## Handler
 
 Pets follow the rules in `09-multiplayer.md`: everyone can adopt one pet they find. Handler classes add more pet
-slots and give pets orders. Pets level up, can die, and count toward the party of 6.
+slots and give pets orders. Pets level up and can die. They do not count toward the party of 6.
 
 **Dog Walker Packmaster** — *Walks into the fight with six leashes in one hand.*
 - Hook: Pack. +2 pet slots (3 total). Every pet fights harder while another pet is within 3 tiles of it.
