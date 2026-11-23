@@ -36,6 +36,12 @@ Abilities level by being used, up to level 15, or 20 for a Primal.
 
 Strength, Dexterity, Constitution, Intelligence, Charisma. Stat points are assigned at each level-up.
 
+## Numbers — Decided
+
+Numbers are mostly percentages that scale with character level and stats; flat numbers are used sometimes. No
+attack misses by design (Daka, 23 November 2026). The formulas are in [05a-scaling-math.md](05a-scaling-math.md)
+(Proposed).
+
 ## Proposed
 
 | Rule | Proposal |
@@ -52,7 +58,7 @@ Strength, Dexterity, Constitution, Intelligence, Charisma. Stat points are assig
 
 ## Open
 
-- What each stat does, in numbers.
+- What each stat does outside abilities (Proposed first pass in 05a-scaling-math.md).
 - How many stat points per level, and how many choices are in the level-up hand.
 - The base ability list, and the first set of unlockable ones.
 - The skill list.

@@ -87,4 +87,4 @@ First pass, RPG-video-game flavoured. Names are placeholders for Daka to change.
 
 ## The class list
 
-See [04a-class-list.md](04a-class-list.md).
+See the roster in [classes/](classes/README.md).

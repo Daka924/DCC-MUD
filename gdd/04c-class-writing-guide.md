@@ -1,7 +1,7 @@
 # Class writing guide
 
 A complete brief for writing new classes for this game. It is written so it can be handed to another writer or
-AI model with no other context. Everything here is how the classes in `04a-class-list.md` were made, updated on 23 November 2026 with the full class kit.
+AI model with no other context. Everything here is how the classes in `classes/` were made, updated on 23 November 2026 with the full class kit.
 
 ---
 
@@ -95,8 +95,8 @@ These are the designer's rules. A class that breaks any of them is rejected.
 5. **No joke classes.** If a class would not be worth picking, it is not finished.
 6. **Not built on the audience.** Every class earns viewers by doing big, splashy, outrageous things. No class is
    about gaining viewers, followers or fame as its mechanic.
-7. **Drawbacks hurt while you are alive.** "You lose it when you die" is not a drawback: you lose everything when
-   you die. A drawback must matter in fights.
+7. **No drawbacks, and nothing misses on its own.** Do not write a drawback for now. No ability has a built-in
+   chance to miss, fizzle or backfire; a chance effect only ever adds something (an extra bounce, a crit).
 8. **Offers ask for one lean.** The condition that earns a class is something a player would do by leaning that way
    for part of floors 1 and 2. Never "complete everything related to X on the floor". Write it as a short
    placeholder; exact tracked measures are designed later.
@@ -241,7 +241,6 @@ Ability rules:
 | --- | --- |
 | Stats | One primary and one secondary, matching the archetype table |
 | Skills | 2 to 4 skills the class boosts or grows faster. Use plain names: fire magic, earth magic, sound magic, death magic, holy magic, nature magic, time magic, sleep magic, control magic, curses, healing, summoning, runes, music, light blades, heavy weapons, ranged weapons, aim, unarmed, shields, armour, stealth, traps, tricks, explosives, crafting, cooking, swimming, mapping, animal handling, leadership, endurance, poison, whips |
-| Drawback | Pick one type: a stat cap; weakness to one damage type; weaker on one kind of terrain; abilities cost health; cannot use one gear type; a shop or faction penalty; a mechanic limit (needs a straight line, must stand still, slows you after use). Make it come from the job too, when possible |
 | Offered when | A short placeholder describing the lean: "used poison a lot", "kept a pet alive", "built things in the hardware store". The game tracks how players interact with the world on floors 1 and 2; exact measures come later |
 | Tier 2 | A renamed stronger form that deepens the same hook. Never a different idea. One line per starter ability saying what it grows into |
 
@@ -271,11 +270,10 @@ Ability rules:
 From the source novels' patterns (used as patterns only, never as names):
 - Ordinary professions become real battle roles: pest control becomes chemical warfare; plumbing becomes water
   and pipe control.
-- A class is a package: skills, stat changes, abilities, a real penalty, sometimes special access.
+- A class is a package: skills, stat changes, abilities, sometimes special access.
 - Classes are offered because of what the player did, including odd or gross things.
 - Classes upgrade into renamed, stronger forms that build on the same idea (an ice caster adds earth, then wind).
 - Power is often held through others: pets, followers, minions.
-- Bodies carry cost: changing shape should hurt or limit you.
 
 From other games:
 - **Draw Steel:** each class builds its own resource during a fight by doing its signature thing. The Meter hook
@@ -292,131 +290,119 @@ Aim for about 150 classes in total, spread so every archetype is well served:
 
 | Archetype | Target count | Already written |
 | --- | --- | --- |
-| Bruiser | 14 | 2 |
-| Duelist | 14 | 1 |
-| Guardian | 14 | 4 |
-| Caster | 16 | 4 |
-| Marksman | 14 | 1 |
-| Summoner | 13 | 4 |
-| Handler | 13 | 3 |
-| Controller | 14 | 5 |
-| Healer | 14 | 2 |
-| Enchanter | 12 | 3 |
-| Trapper | 12 | 2 |
-| Plain | 4 | 2 |
+| Bruiser | 14 | 11 |
+| Duelist | 14 | 11 |
+| Guardian | 14 | 11 |
+| Caster | 16 | 12 |
+| Marksman | 14 | 13 |
+| Summoner | 13 | 11 |
+| Handler | 13 | 8 |
+| Controller | 14 | 13 |
+| Healer | 14 | 8 |
+| Enchanter | 12 | 10 |
+| Trapper | 12 | 7 |
+| Plain | 4 | 4 |
 
-Already written: Gym Bro Berserker, Repo Knight, Overnight Stocker Assassin, Toll Booth Warden, Bouncer Golem,
-Personal Injury Paladin, Customer Service Martyr, Dirty Water Pyromancer, Asphaltomancer, Bee Mage, Podcast Host
-Seer, Skee-Ball Sharpshooter, Funeral Director Necromancer, Wedding Planner Summoner, Influencer Lich, Mall Santa
-Warlord, Dog Walker Packmaster, Exotic Pet Shop Clerk, Rooftop Pigeon Keeper, HOA Inquisitor, DMV Clerk
-Chronomancer, Crossing Guard Sentinel, Mattress Salesman Dreamweaver, Auctioneer Hexer, Diner Oracle, Lifeguard
-Templar, Tattoo Artist Runecarver, Wedding Band Bard, Union Steward Warlock, Boardwalk Carny Trickster, Fireworks
-Stand Operator, Regular Guy With a Sword, Wizard (Basic). Do not repeat these jobs.
+Already written (119): Gym Bro Berserker, Repo Knight, Baggage Handler, Fry Cook, Dockworker, Demolition Worker, Deli Butcher, Boardwalk Strongman, Ironworker, Pretzel Twister, Pro Wrestler, Dirty Water DuoMancer, Asphaltomancer, Bee Mage, Podcast Host Seer, Brick Oven Pizzaiolo, Cranberry Witch, Salt Spreader, Boardwalk Fudge Maker, Weather Forecaster, Coffee Roaster, Pine Cone Druid, Italian Ice Maker, HOA Inquisitor, DMV Clerk Chronomancer, Crossing Guard Sentinel, Mattress Salesman Dreamweaver, Auctioneer Hexer, Jughandle Engineer, Cabana Attendant, Strip Club DJ, Court Stenographer, Wave Master, Salon Queen, Net Fisher, Ticket Inspector, Overnight Stocker Assassin, Barber, Boardwalk Performer, Fencer, Boxing Coach, Deli Slicer, Figure Skater, Pool Shark, Raw Bar Shucker, Locksmith, Base Stealer, Tattoo Artist Runecarver, Wedding Band Bard, Union Steward Warlock, Bagel Baker, Guitar Tech, Sneaker Customizer, Tailgate Captain, Jeweler, Stage Lighting Tech, Parade Marshal, Toll Booth Warden, Bouncer Golem, Personal Injury Paladin, Customer Service Martyr, Lifeguard Templar, Hockey Goon, Umbrella Knight, Sandbagger, Metal Worker, Glassblower, Pine Barrens Fire Warden, Dog Walker Packmaster, Exotic Pet Shop Clerk, Rooftop Pigeon Keeper, Park Ranger, Gull Wrangler, Goat Herder, Truffle Hunter, Pine Barrens Tracker, Diner Oracle, Ice Cream Vendor, Turnpike EMT, Soup Kitchen Cook, Boxing Cutman, Night Pharmacist, Blood Bank Nurse, Gospel Choir Director, Skee-Ball Sharpshooter, Quarterback, Surf Caster, Softball Pitcher, Boardwalk Photographer, Roofing Nailer, Tennis Pro, Toll Token Tosser, Shooting Gallery Attendant, Paper Carrier, Beer League Bowler, Dart Captain, Driving Range Pro, Regular Guy With a Sword, Wizard, Just a Cleric, Standard Issue Archer, Funeral Director Necromancer, Wedding Planner Summoner, Influencer Lich, Mall Santa Warlord, Taffy Puller, Mall Cop, Balloon Clown, Pumpkin Farmer, Arcade Technician, Gingerbread Baker, Boardwalk Fish Ringer, Boardwalk Carny Trickster, Fireworks Stand Operator, Crabber, Gas Pumper, Parking Booter, Marina Rigger, Claw Machine Mechanic. Do not repeat these jobs.
 
 Within each archetype, mix: a few outlandish, most grounded, and use different hooks and different jobs.
 
-## 8. Output template
+## 8. Numbers and output template
+
+Numbers are mostly percentages that scale with the player's level and stats; flat numbers are used sometimes (Daka,
+23 November 2026). Write every number in this notation:
+
+| Written as | Means |
+| --- | --- |
+| **150% Str** | 150% of your Base Damage, scaled by Strength. The same for Dex, Con, Int and Cha |
+| **8% Cha heal** | Heals 8% of the target's maximum health, scaled by Charisma |
+| **15% Con shield** | A shield worth 15% of the receiver's maximum health, scaled by Constitution |
+| **+20% damage (Cha)** | A buff or debuff whose size scales with the stat in brackets |
+| **12 mana, 6s** | Costs 12 mana, 6 second cooldown |
+| **flat** | Does not scale. Used for counts (bounces, summons, stacks), ranges, durations and a few fixed effects |
+
+Rough sizes: a free primary is 80% to 110%; a signature 120% to 200%; a big move 200% to 400% or many smaller hits.
+Heals are 4% to 20% per cast, shields 10% to 20%, buffs +10% to +30%. Crowd control lasts 1 to 3 seconds. Mana costs
+run 8 to 40; cooldowns 3 to 45 seconds.
 
 Write every class in exactly this format:
 
 ```
-**[Class Name]** — *[Tagline]*
-- Archetype: [one of the 11, or two joined with +]
-- Theme: [job] · [literally / magic of its stuff / tool in hand]
-- Hook: [hook name]. [How it works for this class]
-- Resources: [mana, plus any class bar and how it fills]
-- Passive **[Name]**: [effect]
-- Primary **[Name]** ([shape], [cost]): [effect]
-- Signature **[Name]** ([shape], [cost], [cooldown]): [effect]
-- Answer **[Name]** ([shape], [cost], [cooldown]): [effect]
-- Big move **[Name]** ([shape], [cost], [cooldown]): [effect]
-- Path: **[Name]**: [effect] · **[Name]**: [effect] · **[Name]**: [effect] · **[Name]**: [effect]
-- Stats: [primary] / [secondary]. Skills: [2 to 4]
-- Drawback: [one line]
-- Offered when: [the lean, as a short placeholder]
-- Tier 2: **[Name]**. [Starter ability] becomes **[New name]**: [what changes]. (One line each for all four.)
+### [Class Name]
+*[Tagline]*
+- **Theme:** [job] · [the job, fought literally / magic of its stuff / the job's tool, in your hands]
+- **Hook, [hook name]:** [how it works for this class]
+- **Resource:** mana [+ Bar name (what fills it; max)]
+- **Passive · [Name]:** [effect]
+- **Primary · [Name]** ([shape], free): [effect with numbers]
+- **Signature · [Name]** ([shape], [cost], [cooldown]): [effect with numbers]
+- **Answer · [Name]** ([shape], [cost], [cooldown]): [defence or movement, with numbers]
+- **Big move · [Name]** ([shape], [cost], [cooldown]): [effect with numbers]
+- **Path:** [Name] ([effect]) · [Name] ([effect]) · [Name] ([effect]) · [Name] ([effect])
+- **Stats:** [primary] / [secondary] · **Skills:** [2 to 4] · **Offered when:** [the lean, short placeholder]
+- **Tier 2 · [Name]:** [Primary] → [new name] · [Signature] → [new name] · [Answer] → [new name] · [Big move] → [new name]
 ```
+
+For two archetypes, add `· [Archetype] + [Archetype]` after the class name.
 
 ## 9. Worked examples
 
-**Bee Mage** — *Opens a palm and lets the swarm out.*
-- Archetype: Caster
-- Theme: beekeeper · magic of its stuff
-- Hook: Stacks. Every sting adds venom; at 10 stacks the target swells and bursts, damaging everything near it.
-- Resources: mana, plus Honey, a bar that fills with each burst.
-- Passive **Hive Mind**: your swarms share stacks; a monster stung by two swarms gains venom twice as fast.
-- Primary **Sting** (projectile, free): a fast stream of bees toward the cursor, one venom stack per hit.
-- Signature **Swarm** (summon, mana, short): a cloud of bees that chases the monster under the cursor, or the
-  nearest one, for 8 seconds.
-- Answer **Hive Armour** (buff on self, mana, medium): bees cover you for 5 seconds; you take 30% less damage and
-  sting anything that hits you.
-- Big move **Queen** (summon, full Honey bar, long): a giant queen hovers over you for 10 seconds, releasing a swarm
-  every second.
-- Path: **Smoker**: a cone of smoke that slows monsters and doubles venom stacks on them · **Royal Jelly**: spend
-  Honey to heal yourself and nearby allies · **Drone Line**: bees fly in a line, piercing everything · **Apiary**: a
-  placed hive that fires stings on its own.
-- Stats: Intelligence / Dexterity. Skills: nature magic, poison.
-- Drawback: fire damage hurts you 50% more and kills your swarms.
-- Offered when: used poison a lot, or kept an insect pet.
-- Tier 2: **Hive Archon**. Sting becomes **Killer Bees** (every hit adds 2 stacks). Swarm becomes **Plague**
-  (bursting targets release a new swarm). Hive Armour becomes **Living Hive** (stings also slow). Queen becomes
-  **Empress** (two queens).
+These three are copied from the roster in `classes/`.
 
-**Crabber** — *Drops pots across the bay floor, then empties them onto the monsters.*
-- Archetype: Trapper + Handler
-- Theme: Jersey Shore crabber · the job, fought literally
-- Hook: Placed objects and Pack. Crab pots are traps that catch monsters and fill up with crabs; caught crabs can
-  be kept as pets.
-- Resources: mana, plus a Catch bar that fills each time a pot snaps shut.
-- Passive **Bushel**: you keep up to 2 crab pets (more as the class grows). Each full pot adds one crab, up to the
-  limit.
-- Primary **Crab Line** (projectile, free): a weighted line flung toward the cursor; it pulls small monsters a step
-  toward you.
-- Signature **Drop Pot** (placed object, mana, short): a pot at the cursor; the first monster to walk over it is
-  rooted for 3 seconds and pinched over time.
-- Answer **Sideways** (dash, mana, medium): a quick sideways scuttle that leaves your crabs snapping at whatever was
-  chasing you.
-- Big move **Dump the Bushel** (shape at cursor, full Catch bar, long): every pot you have placed bursts, and a wave
-  of crabs swarms the area for 6 seconds.
-- Path: **Old Bay**: a cloud of spice that makes monsters vulnerable · **Bait Bag**: monsters are drawn toward a
-  pot · **Shell Armour**: a crab pet clings to an ally and shields them · **King Crab**: one crab pet grows huge and
-  taunts monsters.
-- Stats: Dexterity / Charisma. Skills: traps, animal handling.
-- Drawback: your pots and crabs are weak out of water areas; pinch damage halves on dry stone floors.
-- Offered when: set a lot of traps, or caught creatures on the Shore.
-- Tier 2: **Bay Baron**. Crab Line becomes **Trotline** (hooks three monsters at once). Drop Pot becomes **Pot
-  Line** (places three pots in a row). Sideways becomes **Molt** (leave a crab-shell decoy behind). Dump the Bushel
-  becomes **Blue Claw Tide** (crabs stay as pets for the rest of the fight).
+### Bee Mage (original)
+*Opens a palm and lets the swarm out.*
+- **Theme:** beekeeper · magic made of the job's stuff
+- **Hook, Stacks:** every sting adds venom; at 10 stacks the target bursts, damaging everything near it.
+- **Resource:** mana (venom is the hook, not a bar)
+- **Passive · Hive Mind:** a monster stung by two different swarms gains venom twice as fast.
+- **Primary · Sting** (projectile, free): a fast stream of bees toward the cursor, 70% Int per hit, one venom each.
+- **Signature · Swarm** (summon, 12 mana, 6s): a bee cloud chases the monster under the cursor, or the nearest one, for 8s.
+- **Answer · Hive Armour** (self, 15 mana, 14s): bees cover you for 5s: 30% less damage taken (Int), attackers get venom.
+- **Big move · Queen** (summon, 45 mana, 40s): a giant queen hovers over you for 10s, releasing a swarm every second.
+- **Path:** Smoker (a cone that slows and doubles venom) · Royal Jelly (heal yourself and allies nearby 10% Int) · Drone Line (bees fly in a piercing line) · Apiary (a placed hive that stings on its own).
+- **Stats:** Int / Dex · **Skills:** nature magic, poison · **Offered when:** used poison a lot, or kept an insect pet.
+- **Tier 2 · Hive Archon:** Sting → Killer Bees (two venom per hit) · Swarm → Plague (bursts release a new swarm) · Hive Armour → Living Hive (also slows) · Queen → Empress (two queens).
 
-**Toll Token Tosser** — *Flicks tokens off every wall in the room and leaves monsters spitting teeth.*
-- Archetype: Marksman
-- Theme: toll collector's token jar · the job's tool, in your hands
-- Hook: Combo with luck. Tokens ricochet; every bounce has a chance to bounce again, and a lucky streak builds
-  Jackpot.
-- Resources: mana, plus Jackpot, a bar that fills with every extra bounce.
-- Passive **Token on a String**: one token is tied to your wrist and snaps back after each throw, so your primary
-  never runs out.
-- Primary **Flick** (projectile, free): a token toward the cursor that bounces off walls and monsters; each bounce
-  has a 40% chance of another.
-- Signature **Exact Change** (projectile, mana, short): three tokens that all hit the same monster, bouncing off it
-  and back; each hit chips its teeth, making it wounded.
-- Answer **String Swing** (circle around you, mana, medium): whirl the token on its string to knock back everything
-  near you.
-- Big move **Jackpot** (shape at cursor, full Jackpot bar, long): a shower of tokens rains on an area, every one
-  bouncing.
-- Path: **Slug**: a fake token that stuns the first monster hit · **Heads or Tails**: your next throw does double
-  damage or nothing · **Token Belt**: three strings, three snap-back tokens · **Lucky Penny**: a bounce that hits a
-  wounded monster always bounces again.
-- Stats: Dexterity / Charisma. Skills: ranged weapons, aim, tricks.
-- Drawback: luck works both ways; 10% of throws fizzle and drop at your feet.
-- Offered when: threw a lot of small objects, or gambled loot boxes.
-- Tier 2: **Turnpike Treasurer**. Flick becomes **Ricochet** (60% chance per bounce). Exact Change becomes **Bulk
-  Fare** (five tokens). String Swing becomes **Chain Swing** (pulls monsters in, then knocks them away). Jackpot
-  becomes **Progressive Jackpot** (grows each time it is used in the same fight).
+### Crabber (approved) · Trapper + Handler
+*Drops pots across the bay floor, then empties them onto the monsters.*
+- **Theme:** Jersey Shore crabber · the job, fought literally
+- **Hook, Placed objects + Pack:** crab pots are traps that root monsters and fill up with crabs; caught crabs
+  become pets.
+- **Resource:** mana + Catch (+1 each time a pot snaps shut; 6 max)
+- **Passive · Bushel:** keep up to 2 crab pets (more along the path). Each pot that snaps shut adds one crab, up to
+  the limit. Crabs deal 30% Dex per pinch.
+- **Primary · Crab Line** (projectile, free): 90% Dex; pulls a small monster one step toward you.
+- **Signature · Drop Pot** (trap, 10 mana, 5s): the first monster over it is rooted for 3s and pinched for 40% Dex
+  per second.
+- **Answer · Sideways** (dash, 12 mana, 9s): a quick sideways scuttle; your crabs snap at whatever was chasing you
+  for 80% Dex.
+- **Big move · Dump the Bushel** (cursor area, full Catch, 40s): every pot you placed bursts and a wave of crabs
+  swarms the area for 6s, each crab 30% Dex per pinch.
+- **Path:** Old Bay (a spice cloud: monsters take +15% damage (Int) for 5s) · Bait Bag (monsters are pulled toward a
+  pot) · Shell Armour (a crab clings to an ally and shields them 12% Con) · King Crab (one crab grows huge and taunts;
+  +1 crab slot).
+- **Stats:** Dex / Cha · **Skills:** traps, animal handling · **Offered when:** set a lot of traps, or caught
+  creatures on the Shore.
+- **Tier 2 · Bay Baron:** Crab Line → Trotline (hooks 3 monsters) · Drop Pot → Pot Line (3 pots in a row) · Sideways
+  → Molt (leaves a shell decoy) · Dump the Bushel → Blue Claw Tide (crabs stay as pets for the rest of the fight).
+
+### Toll Token Tosser (pitch, Daka's design)
+*Flicks tokens off every wall in the room and leaves monsters spitting teeth.*
+- **Theme:** toll collector's token jar · the job's tool, in your hands
+- **Hook, Combo:** tokens ricochet off walls and monsters, including bouncing several times off the same monster.
+- **Resource:** mana + **Luck** (fills with every bounce; spent to make the next throws luckier)
+- **Passive · Token on a String:** one token is tied to your wrist and snaps back after every throw, so you never run out. Each bounce has a chance to bounce again, raised by Luck.
+- **Primary · Flick** (projectile, free): a token that bounces between nearby targets and walls, up to 3 times, 70% Dex per hit; bounces can return to the same monster.
+- **Signature · Chip Their Teeth** (projectile, 10 mana, 5s): three tokens rattle back and forth off one monster: 60% Dex each, and it is wounded (heals 50% less) for 5s.
+- **Answer · String Swing** (circle around you, 12 mana, 10s): whirl the token on its string to knock back everything near you, 90% Dex.
+- **Big move · Jackpot** (shape at cursor, full Luck, 35s): a shower of tokens rains on an area, every one bouncing at least twice, 80% Dex per hit.
+- **Path:** Lucky Streak (spend 30 Luck: for 6s every bounce bounces again) · Token Belt (three strings, three tokens per Flick) · Slug (a heavy token that stuns 1s) · Heads Up (tokens that hit a wounded monster deal +30% damage (Dex)).
+- **Stats:** Dex / Cha · **Skills:** ranged weapons, aim, tricks · **Offered when:** threw a lot of small objects, or gambled loot boxes.
+- **Tier 2 · Turnpike Treasurer:** Flick → Ricochet (five bounces) · Chip Their Teeth → Knock Their Teeth Out (five tokens, longer wound) · String Swing → Chain Swing (pulls in, then knocks away) · Jackpot → Progressive Jackpot (grows each use in a fight).
 
 Why these work: the archetype matches what the kit does; the hook is named and defined; every ability comes from
 something the job really does; each kit has a primary, a hook ability, an escape and a big moment; costs and
-shapes are stated; the drawback bites in a fight; the tier 2 grows every starter ability instead of replacing it.
+shapes are stated; the numbers scale with a stat; nothing misses on its own; the tier 2 grows every starter ability instead of replacing it.
 
 ## 10. Self-check before handing a class in
 
@@ -429,7 +415,8 @@ shapes are stated; the drawback bites in a fight; the tier 2 grows every starter
 - [ ] Is the hook named from the menu and defined?
 - [ ] Does each ability come from something the job really does?
 - [ ] Are there 4 path abilities, and does tier 2 grow each starter ability?
-- [ ] Does the drawback hurt during a fight?
+- [ ] No drawback, and no ability that can miss or fizzle on its own?
+- [ ] Are numbers written as % of a stat ("150% Str", "heal 8% Cha") or a flat number, with mana cost and cooldown?
 - [ ] No vehicle, no audience mechanic, no exact timing, no turns, no reused names?
 - [ ] Does the tagline avoid "X as a Y", "X is a Y" and "X, but Y"?
 - [ ] Is it worth picking?

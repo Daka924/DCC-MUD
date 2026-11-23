@@ -1,7 +1,7 @@
 # How to build a class
 
 A class is built from parts, in this order. Each part has a short menu, so a new class is mostly picking from
-menus and then writing the fun bits. The list in `04a-class-list.md` is written in this format.
+menus and then writing the fun bits. The full roster in `classes/` is written in this format, with the numbers from `05a-scaling-math.md`.
 
 Status: the filters below are **Decided** (from Daka's notes of 17 November 2026). The menus and the template are
 **Proposed**.
@@ -14,11 +14,13 @@ Status: the filters below are **Decided** (from Daka's notes of 17 November 2026
 2. **It only measures what the game can count.** Hits, kills, damage dealt and taken, abilities used, items used,
    time, distance, positions, health levels. "Staying silent" or "arguing" cannot be a rule.
 3. **No vehicles.** Nothing that needs a drivable vehicle to be built or drawn.
-4. **No joke classes.** Every class has real strengths and real weaknesses.
+4. **No joke classes.** Every class is worth picking and has a clear way to fight.
 5. **The audience is not a class.** Any class earns viewers by doing big, splashy, outrageous things. No class is
    built around gaming the audience.
-6. **Drawbacks fit permadeath.** A drawback must hurt while you are alive and fighting. "You lose it when you die"
-   is not a drawback, because you lose everything when you die.
+6. **No drawbacks for now, and nothing misses on its own** (Daka, 23 November 2026). Classes carry no built-in
+   negatives; they may come back later. No ability has a built-in chance to miss or fizzle; chance effects only
+   ever add something (an extra bounce, a crit). If drawbacks return, they must hurt while you are alive, never
+   "you lose it when you die".
 7. **Offers are earned by one lean, not by doing everything.** An *offered when* condition is one or two measures
    a player would hit by leaning that way for part of floors 1 and 2, never by completing a whole floor's worth of
    related activity.
@@ -115,7 +117,8 @@ the path opens new abilities. Write the tier 2 name and one line per starter abi
 - A class can add **one or more class bars** that fill by doing the class's thing (hits landed, damage taken, coins
   thrown) and are spent on its abilities.
 - Some abilities cost **health** or an **item** instead, when that fits the job.
-- Every ability states its cost and roughly how long its cooldown is (none, short, medium, long).
+- Every ability states its cost and cooldown, and its numbers in the notation of `05a-scaling-math.md`: mostly a
+  percentage of a stat that grows with level ("150% Str", "heal 8% Cha"), sometimes a flat number.
 
 ### Shapes (Decided)
 
@@ -129,13 +132,12 @@ A class has one archetype, or **two when the idea is really strong** (for exampl
 also keeps crabs as pets: Trapper and Handler). With two, the kit must serve both: at least one starter ability for
 each.
 
-## Step 6: stats, skills, drawback, offer, tier 2
+## Step 6: stats, skills, offer, tier 2
 
 | Part | Menu |
 | --- | --- |
 | Stats | One primary, one secondary, from the archetype table |
 | Skills | 2 to 4 skills the class boosts or grows faster |
-| Drawback types | Stat cap; weakness to one damage type; weaker on one kind of terrain; abilities cost health; cannot use one gear type; shop or faction penalty; a mechanic limit (needs a straight line, must stand still) |
 | Offer measures | Placeholders for now. Daka has decided the game will silently track how players interact with the world on floors 1 and 2 (Project Zomboid style); the exact measures are designed once the classes have a clear through line |
 | Tier 2 | A renamed stronger form that deepens the same hook. Never a different idea |
 
@@ -156,7 +158,6 @@ Big move:           name (shape, cost, cooldown): effect
 Path:               4 abilities unlocked as the class levels, one line each
 Stats:              primary / secondary
 Skills:
-Drawback:
 Offered when:       the lean that earns it (placeholder until tracking is designed)
 Tier 2:             name, and what each starter ability grows into
 ```
