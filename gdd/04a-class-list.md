@@ -7,6 +7,10 @@ Changes from the first draft: the ice cream truck class is cut (vehicle); every 
 matches how it plays; no class is built on the audience; nothing measures talking or silence; offers ask for one
 lean, not a whole floor; drawbacks all bite while you are alive; taglines rewritten.
 
+**Not yet in the full kit format.** These 33 still list three signature abilities. The new kit (a passive, 4
+starter abilities, a path, and tier 2 growth for each) is in `04b-class-framework.md`, with three classes written
+in full in `04c-class-writing-guide.md`. The 33 get converted next.
+
 ## Bruiser
 
 **Gym Bro Berserker** — *Gets bigger every rep and throws monsters like plates.*
